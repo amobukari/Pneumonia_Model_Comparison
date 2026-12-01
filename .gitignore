@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Dataset - do not upload
+dataset/
+chest_xray/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.idea/
+
+# Secrets
+.env
+.streamlit/secrets.toml

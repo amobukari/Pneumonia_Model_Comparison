@@ -1,0 +1,15 @@
+{
+    "model": "Custom CNN",
+    "threshold": 0.5,
+    "accuracy": 0.7980769230769231,
+    "precision": 0.7761506276150628,
+    "sensitivity": 0.9512820512820512,
+    "specificity": 0.5427350427350427,
+    "f1_score": 0.8548387096774194,
+    "roc_auc": 0.8966031119877274,
+    "mcc": 0.56492635075485,
+    "true_negative": 127,
+    "false_positive": 107,
+    "false_negative": 19,
+    "true_positive": 371
+}

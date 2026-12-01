@@ -1,0 +1,19 @@
+{
+    "model": "Custom CNN",
+    "selected_threshold": 0.47,
+    "selection_rule": "Highest validation sensitivity among thresholds with validation specificity >= 0.90",
+    "validation_metrics": {
+        "threshold": 0.47,
+        "accuracy": 0.9185043144774688,
+        "precision": 0.9649595687331537,
+        "sensitivity": 0.9238709677419354,
+        "specificity": 0.9029850746268657,
+        "f1_score": 0.9439683586025049,
+        "roc_auc": 0.9676215695714974,
+        "mcc": 0.7973756189050121,
+        "TN": 242.0,
+        "FP": 26.0,
+        "FN": 59.0,
+        "TP": 716.0
+    }
+}
